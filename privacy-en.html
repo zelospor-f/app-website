@@ -32,7 +32,7 @@
 <div class="container">
 <section>
 <h2>Privacy Policy</h2>
-<p class="muted">Last updated: November 28, 2026</p>
+<p class="muted">Last updated: December 15, 2026</p>
 <p>This policy explains what data the ZELO Sport app collects and how we use it. By using the app you agree to it.</p>
 
 <h3>1. Data we collect</h3>
@@ -46,6 +46,8 @@
 <li><strong>Purchase data:</strong> purchases and subscriptions are made through Google Play. We do not see or store your card details. We receive proof of the transaction from Google (purchase token, product, and status) to verify it and activate what you bought.</li>
 <li><strong>Withdrawal data:</strong> when you request a withdrawal of your Kora balance we collect your receiving wallet address (USDT on BNB Smart Chain), the amount, and the request status. We may ask for additional verification data to prevent fraud.</li>
 <li><strong>Approximate country:</strong> we infer your country (a two-letter code only, such as TR) from your connection address (IP) when you open the app. We keep only the code, not your IP address, city or precise location. We do not ask for location permission.</li>
+<li><strong>Device ID for fraud prevention:</strong> we compute an anonymised fingerprint (a SHA-256 hash that cannot be reversed to the original ID) from the app-specific device identifier and store it with your account, to stop people creating multiple accounts on one device to exploit invites and rewards. We do not use it for advertising and do not share it with anyone.</li>
+<li><strong>Crash and integrity data:</strong> when the app crashes we collect a technical report (device model, OS version, app version and crash details) through Firebase Crashlytics so we can fix it. We use Google Play Integrity to verify that the app is genuine and unmodified, to protect accounts from fraud.</li>
 <li><strong>Device and usage data:</strong> advertising ID and general technical information collected through the advertising services listed below.</li>
 </ul>
 
@@ -69,7 +71,7 @@
 <li><strong>Supabase:</strong> database hosting, authentication, and storage of voice messages.</li>
 <li><strong>Cloudflare:</strong> storage and delivery of the photos and videos you upload (Cloudflare R2).</li>
 <li><strong>IP-to-country lookup service:</strong> receives your connection address momentarily only to determine the country; we do not keep it.</li>
-<li><strong>Google:</strong> sign-in with Google when you choose it, Google Play Billing for payments, Google Play Install Referrer to read invite codes, and Firebase Cloud Messaging to deliver notifications.</li>
+<li><strong>Google:</strong> sign-in with Google when you choose it, Google Play Billing for payments, Google Play Install Referrer to read invite codes, Firebase Cloud Messaging to deliver notifications, Firebase Crashlytics for crash reports, and Google Play Integrity to verify app integrity.</li>
 <li><strong>Google AdMob:</strong> shows ads in the app and may use the advertising ID and device data. You can manage ad personalization in your device settings.</li>
 <li><strong>BNB Smart Chain:</strong> used to carry out USDT withdrawals. It is a public network and its transactions are visible to everyone.</li>
 </ul>
