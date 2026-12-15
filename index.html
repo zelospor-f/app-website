@@ -20,27 +20,53 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
+<header class="hero">
 <div class="logo"><img src="king-logo.jpg" alt="ZELO Sport" onerror="this.remove()">Z</div>
-<h1>ZELO Sport</h1>
-<p>تطبيق مجتمع الرياضة: توقعات المباريات، الأندية، الغرف، ودعم المنشورات.</p>
+<h1>ZELO <span>Sport</span></h1>
+<p class="tag">مجتمع عشاق كرة القدم</p>
+<p class="lead">نقاش المباريات مع المشجعين، توقّعات ولوحات ترتيب، غرف مباشرة، ودعم للمبدعين، كل ذلك في تطبيق واحد.</p>
+<a class="dl" href="https://play.google.com/store/apps/details?id=com.zelosport.app" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M5 3.5v17l9.2-8.5L5 3.5zm10.4 7.2L7 3l11.6 6.7-3.2 1zm0 2.6l3.2 1L7 21l8.4-7.7zM19.8 10.3l2.2 1.7-2.2 1.7-3.3-1.7 3.3-1.7z"/></svg><span>حمّل التطبيق من <bdi>Google Play</bdi></span></a>
+<div class="chips"><span class="chip">توقعات المباريات</span><span class="chip">لوحات الترتيب</span><span class="chip">غرف المباريات المباشرة</span><span class="chip">صندوق المبدعين</span></div>
 </header>
 <nav class="toc">
-<a href="index.html">الرئيسية</a><a href="privacy.html">سياسة الخصوصية</a><a href="terms.html">شروط الاستخدام</a><a href="refunds.html">الدفع والاسترداد</a><a href="delete-account.html">حذف الحساب</a><a href="child-safety.html">سلامة الأطفال</a><a href="mailto:support@zelosport.net">الدعم</a><a href="index-en.html" hreflang="en">English</a>
+<a href="index.html">الرئيسية</a><a href="matches.html">المباريات</a><a href="#faq">الأسئلة الشائعة</a><a href="privacy.html">سياسة الخصوصية</a><a href="terms.html">شروط الاستخدام</a><a href="refunds.html">الدفع والاسترداد</a><a href="delete-account.html">حذف الحساب</a><a href="child-safety.html">سلامة الأطفال</a><a href="mailto:support@zelosport.net">الدعم</a><a href="index-en.html" hreflang="en">English</a>
 </nav>
 <div class="container">
-<section class="dl-box">
-<a class="dl" href="https://play.google.com/store/apps/details?id=com.zelosport.app" target="_blank" rel="noopener">&#9654; حمّل التطبيق من Google Play</a>
-<p class="muted">متاح لأندرويد</p>
-</section>
-
 <section id="features">
 <h2>مميزات التطبيق</h2>
 <div class="features">
-<div class="card"><div class="icon">⚽</div><h3>توقعات المباريات</h3><p>توقّع نتائج المباريات ونافس اللاعبين الآخرين على لوحات الترتيب. المشاركة مجانية.</p></div>
-<div class="card"><div class="icon">🏟️</div><h3>الأندية والغرف</h3><p>اختر ناديك المفضل وتابع النقاش داخل غرف الدردشة مع مشجعي فريقك.</p></div>
-<div class="card"><div class="icon">🎁</div><h3>دعم المنشورات</h3><p>ادعم المنشورات التي تعجبك بالهدايا والقمصان داخل التطبيق.</p></div>
-<div class="card"><div class="icon">🏅</div><h3>شعار ناديك</h3><p>اعرض شعار ناديك بجانب اسمك وخصّص ملفك الشخصي بالاشتراك.</p></div>
+<div class="card"><div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 5h-5L8 10z"/></svg></div><h3>توقعات المباريات</h3><p>توقّع نتائج المباريات ونافس اللاعبين الآخرين على لوحات الترتيب. المشاركة مجانية.</p></div>
+<div class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M4 20V10l8-6 8 6v10"/><path d="M9 20v-6h6v6"/></svg></div><h3>الأندية والغرف</h3><p>اختر ناديك المفضل وتابع النقاش داخل غرف الدردشة مع مشجعي فريقك.</p></div>
+<div class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.6-7 10-7 10z"/></svg></div><h3>دعم المنشورات</h3><p>ادعم المنشورات التي تعجبك بالهدايا والقمصان داخل التطبيق.</p></div>
+<div class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .8-4.4 4.2 1.1 6L12 16.7 6.7 19.6l1.1-6L3.4 9.4l6-.8z"/></svg></div><h3>ملفك الشخصي</h3><p>اعرض شعار ناديك بجانب اسمك وخصّص ملفك الشخصي بالاشتراك.</p></div>
+</div>
+</section>
+<section id="how">
+<h2>ابدأ في ثلاث خطوات</h2>
+<div class="steps">
+<div class="step"><h3>حمّل التطبيق</h3><p>من متجر Google Play على أندرويد.</p></div>
+<div class="step"><h3>أنشئ حسابك</h3><p>اختر اسمك واسم المستخدم وناديك المفضل.</p></div>
+<div class="step"><h3>شارك المجتمع</h3><p>انشر وتوقّع وادخل غرف المباريات.</p></div>
+</div>
+</section>
+<section id="faq">
+<h2>الأسئلة الشائعة</h2>
+<div class="faq">
+<details><summary>ما هو ZELO Sport؟</summary><div class="ans"><p>مجتمع لعشاق كرة القدم: تنشر وتتابع المنشورات والفيديوهات القصيرة، وتتوقّع نتائج المباريات، وتدخل غرف المباريات، وتنافس على لوحات الترتيب. التطبيق مستقل وغير تابع لأي نادٍ أو دوري.</p></div></details>
+<details><summary>من يستطيع استخدام التطبيق؟</summary><div class="ans"><p>من عمره 13 سنة فأكثر. أما شراء الكورة وإرسال الدعم واستلامه وسحب الأرباح فمتاحة لمن عمره 18 سنة فأكثر فقط. حساب واحد لكل شخص.</p></div></details>
+<details><summary>كيف أنشئ حسابي وأغيّر اسمي؟</summary><div class="ans"><p>تسجّل بالبريد الإلكتروني أو بحساب Google وتختار اسمك المستعار واسم المستخدم وناديك المفضل. يمكن تغيير الاسم المستعار مرة كل 7 أيام، واسم المستخدم مرة كل 30 يومًا، من الإعدادات.</p></div></details>
+<details><summary>هل المشاركة في التوقعات مجانية؟</summary><div class="ans"><p>نعم، المشاركة مجانية ولا يُطلب أي مبلغ للدخول. وعناصر الشراء المدفوعة لا تُستخدم في التوقعات. لا نضمن دقة أي توقع، وليست نصيحة مالية.</p></div></details>
+<details><summary>ما هي «الكورة»؟</summary><div class="ans"><p>عملة داخل التطبيق. تُكسب بحسب القواعد المعلنة داخل التطبيق: بالتوقعات الصحيحة بالنتيجة الدقيقة، أو بالدعوات، أو بمشاهدة الإعلانات، أو باستلام الدعم من الآخرين، أو بشرائها من Google Play. تُستخدم لدعم المنشورات وتعزيزها وغيرها داخل التطبيق.</p></div></details>
+<details><summary>كيف أدعو صديقًا؟</summary><div class="ans"><p>من شاشة «ادعُ أصدقاءك» تنسخ رابطك الخاص وترسله لصديقك. تُحتسب الدعوة عندما يثبّت التطبيق من الرابط وينشئ حسابًا ويتفاعل فعليًا. ولمنع التلاعب لا تُحتسب الدعوات المتكررة من نفس الجهاز.</p></div></details>
+<details><summary>كيف أدعم منشورًا؟</summary><div class="ans"><p>اضغط أيقونة الدعم على المنشور واختر هدية أو قميصًا. يصل الدعم إلى صاحب المنشور كورةً في رصيده وفق القواعد المعروضة في التطبيق.</p></div></details>
+<details><summary>كيف أسحب كورتي؟</summary><div class="ans"><p>السحب متاح لصاحب الحساب المشترك (الموثَّق بالاشتراك) والمؤهل، بعملة USDT على شبكة BNB Smart Chain (BEP20) إلى محفظة خارجية يملكها. السعر والحد الأدنى والرسوم ومدة المعالجة تظهر داخل التطبيق قبل التأكيد وقد تتغير. تأكد من العنوان والشبكة، فعمليات البلوكتشين لا تُلغى بعد التنفيذ. إن رُفض الطلب تعود الكورة إلى رصيدك ويصلك سبب الرفض في الإشعارات.</p></div></details>
+<details><summary>ما هو برنامج المبدعين؟</summary><div class="ans"><p>برنامج شهري يكافئ أصحاب المحتوى الرياضي الأصلي بحسب تفاعل المجتمع مع منشوراتهم، وفق شروط تظهر في شاشة البرنامج داخل التطبيق. المكافآت غير مضمونة والأرقام تقديرية. التفاصيل في <a href="creators.html">صفحة برنامج المبدعين</a>.</p></div></details>
+<details><summary>ما الذي يقدمه الاشتراك المدفوع؟</summary><div class="ans"><p>ثلاث باقات: الأساسية والمميّزة والكاملة، بدفع شهري أو سنوي عبر Google Play. تفتح مزايا مثل شعار ناديك بجانب اسمك ومنشورات أطول والرسائل الصوتية ونشر الصور والفيديو، وتظهر المزايا والأسعار في شاشة الاشتراكات. لإلغاء الاشتراك: Google Play ← المدفوعات والاشتراكات ← الاشتراكات. وحذف الحساب لا يلغيه.</p></div></details>
+<details><summary>ما هو تعزيز المنشور؟</summary><div class="ans"><p>تصرف الكورة لتعزيز منشور ليصل إلى مشاهدين أكثر. التكلفة والمدة تظهر قبل التأكيد، ولا نضمن عددًا محددًا من المشاهدات.</p></div></details>
+<details><summary>كيف أتابع المباريات وأتفاعل فيها؟</summary><div class="ans"><p>من قسم المباريات تتابع النتائج والجداول، وتدخل غرف المباريات للنقاش المباشر مع المشجعين، وتشارك في لوحات الترتيب الأسبوعية. من الإعدادات تفعّل إشعارات الدوريات التي تهمك.</p></div></details>
+<details><summary>كيف أبلّغ عن محتوى أو أحظر مستخدمًا؟</summary><div class="ans"><p>من قائمة المنشور أو الملف الشخصي اختر «إبلاغ» أو «حظر». يمكنك إدارة المحظورين من الإعدادات. ننظر في البلاغات ونحذف المخالف أو نوقف الحساب عند الحاجة.</p></div></details>
+<details><summary>كيف أحذف حسابي؟</summary><div class="ans"><p>من الإعدادات ← الحساب ← حذف الحساب، أو عبر <a href="delete-account.html">صفحة حذف الحساب</a>. يُحذف الحساب وبياناته نهائيًا ولا يمكن التراجع.</p></div></details>
+<details><summary>كيف أتواصل مع الدعم؟</summary><div class="ans"><p>راسلنا على <a href="mailto:support@zelosport.net">support@zelosport.net</a>، أو من مركز المساعدة داخل التطبيق، أو عبر <a href="https://t.me/ZeloSport" target="_blank" rel="noopener">تيليجرام</a>.</p></div></details>
 </div>
 </section>
 <section id="premium">
