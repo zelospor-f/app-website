@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.zelosport.app",
+      "sha256_cert_fingerprints": [
+        "9F:6C:71:26:F6:2A:4A:4A:41:05:CF:01:A3:48:8E:13:7C:CA:37:14:F8:57:D4:14:FD:8B:DE:A2:B8:A6:B7:2E",
+        "E0:CB:04:F7:A6:0B:09:F4:CA:34:2D:3A:1C:3F:EA:35:F9:D8:12:05:F8:8A:28:2D:1B:41:BC:E6:54:47:7E:0F",
+        "74:0E:C4:B8:4E:62:07:08:46:5D:5B:CA:35:8D:E6:F2:73:DF:41:50:8F:F6:91:0D:84:7E:3B:60:59:2A:5C:DD"
+      ]
+    }
+  }
+]
