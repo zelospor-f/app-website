@@ -104,3 +104,7 @@ html[dir="ltr"] ul,html[dir="ltr"] ol{padding-right:0;padding-left:22px}
 html[dir="ltr"] .notice{border-right:0;border-left:4px solid var(--accent-gold)}
 html[dir="rtl"] ol{padding-right:22px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.dlrow{margin-top:14px;text-align:center}
+.dl2{display:inline-flex;align-items:center;gap:10px;padding:13px 30px;border-radius:16px;border:2px solid var(--accent-gold);color:var(--accent-gold);font-weight:900;font-size:1.02rem;text-decoration:none;background:rgba(245,195,90,.08);transition:.2s}
+.dl2 svg{width:20px;height:20px;fill:var(--accent-gold)}
+.dl2:hover{filter:brightness(1.1);transform:translateY(-1px)}
